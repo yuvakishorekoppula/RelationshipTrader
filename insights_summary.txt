@@ -1,0 +1,14 @@
+--- Trader Performance by Market Sentiment ---
+
+               Closed PnL                    Size USD
+                     mean         sum  count     mean
+classification                                       
+Extreme Fear        34.54   739110.25  21400  5349.73
+Extreme Greed       67.89  2715171.31  39992  3112.25
+Fear                54.29  3357155.44  61837  7816.11
+Greed               42.74  2150129.27  50303  5736.88
+Neutral             34.31  1292920.68  37686  4782.73
+
+Conclusion:
+The analysis groups historical trading data by the daily Bitcoin Fear and Greed Index.
+Refer to the 'charts' directory for visual distributions of PnL and Volume across different market sentiments.
